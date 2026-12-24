@@ -1,5 +1,5 @@
 # Swarm Rebuild - Firefox Extension
 
-Forked from: [Swarm Rebuild](https://github.com/dhvanilpatel/swarm-rebuild)
+Forked from: [Swarm Rebuild](https://github.com/DhvanilPatel/swarm-cursors)
 
 All credits goes to rightful owner of the original repository.
