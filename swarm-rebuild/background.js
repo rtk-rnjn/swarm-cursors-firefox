@@ -157,7 +157,7 @@ async function run(tab, {
         });
         await browser.action.setTitle({
             tabId: tab.id,
-            title: "Swarm Rebuild can't run on this page"
+            title: "Swarm Cursors can't run on this page"
         });
         setTimeout(() => {
             browser.action.setBadgeText({
@@ -166,7 +166,7 @@ async function run(tab, {
             });
             browser.action.setTitle({
                 tabId: tab.id,
-                title: "Swarm Rebuild (Alt+Shift+S)"
+                title: "Swarm Cursors (Ctrl+Alt+S)"
             });
         }, 2500);
     }
