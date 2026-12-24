@@ -149,19 +149,29 @@
     <h1>Swarm Cursors</h1>
     <fieldset>
         <legend>When should the swarm play?</legend>
-        <label class="opt"><input type="radio" name="mode" value="off"><span>Only when I click the icon or press Alt+Shift+S<small>Default. The extension can't see any
-                    page until you click.</small></span></label>
-        <label class="opt"><input type="radio" name="mode" value="sites"><span>Automatically, on sites I choose<small>Every page you open on these sites gets
-                    rebuilt.</small></span></label>
+        <label class="opt">
+            <input type="radio" name="mode" value="off">
+            <span>Only when I click the icon or press Alt+Shift+S<small>Default. The extension can't see any page until you click.</small></span>
+        </label>
+        <label class="opt">
+            <input type="radio" name="mode" value="sites">
+            <span>Automatically, on sites I choose<small>Every page you open on these sites gets rebuilt.</small></span>
+        </label>
         <div id="sites" hidden>
-            <form id="add"><input id="host" type="text" placeholder="example.com" autocomplete="off" spellcheck="false" aria-label="Site to add"><button type="submit">Add
-                    site</button></form>
+            <form id="add">
+                <input id="host" type="text" placeholder="example.com" autocomplete="off" spellcheck="false" aria-label="Site to add">
+                <button type="submit">Add site</button>
+            </form>
             <ul id="list"></ul>
         </div>
-        <label class="opt"><input type="radio" name="mode" value="all"><span>Automatically, on every site<small>Every page you open gets rebuilt.</small></span></label>
+        <label class="opt"><input type="radio" name="mode" value="all">
+            <span>Automatically, on every site<small>Every page you open gets rebuilt.</small></span>
+        </label>
     </fieldset>
-    <p class="note">Your browser asks you to allow access before automatic play can start, and switching back to “Only when I click” gives that access up. Press Esc to
-        skip a rebuild. Nothing is collected or sent anywhere.</p>
+    <p class="note">
+        Your browser asks you to allow access before automatic play can start, and switching back to “Only when I click” gives that access up. Press Esc to skip a
+        rebuild. Nothing is collected or sent anywhere.
+    </p>
     <p id="status" role="status"></p>
     <script src="options.js"></script>
 </body>
